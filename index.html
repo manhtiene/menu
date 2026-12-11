@@ -3,29 +3,34 @@
 <head>
 <meta charset="utf-8">
 <title>VPN Mạnh Tiến</title>
-<meta name="claude:search" content="Trang giới thiệu dịch vụ VPN dạng hồ sơ cá nhân: ảnh đại diện, huy hiệu xác thực, ba tab Bảng giá, Ứng dụng, Liên hệ. Giao diện sáng có nền lưới, chế độ tối, hiệu ứng tuyết rơi, nút Zalo nổi. Giống trang link-in-bio hoặc danh thiếp số.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f6f9ff">
+<meta name="claude:search" content="Trang giới thiệu dịch vụ VPN dạng hồ sơ cá nhân: ảnh đại diện, huy hiệu xác thực, ba tab Bảng giá, Ứng dụng, Liên hệ. Giao diện sáng có nền lưới, chế độ tối, nút Zalo nổi. Giống trang link-in-bio hoặc danh thiếp số.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+html{color-scheme:light}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f9ff;--card:#fff;--soft:#f2f7fe;--ln:#dde8f6;--tx:#13213b;--mu:#61708b;--ac:#3a86d8;--ac2:#2563b8;--grid:rgba(58,134,216,.07);--sh:rgba(37,99,184,.32);--wb:#fdecec;--wt:#b42323;--cn:#8a4b00;--cnb:#fff1cf;--ov:rgba(19,33,59,.38)}
 --bg:#eef3fc;--card:#fff;--soft:#f3f7fe;--ln:#d6e4f6;--tx:#0f1b33;--mu:#5a6a85;--ac:#2f7fc1;--ac2:#1f5fa0;--grid:rgba(47,127,193,.08);--wb:#fdeaea;--wt:#a11d1d;--cn:#8a4b00;--cnb:#ffefc7}
-:root[data-theme="dark"]{--bg:#0a1222;--card:#101a30;--soft:#0e1829;--ln:#223455;--tx:#eaf1fb;--mu:#9db0cc;--ac:#4a9be0;--ac2:#2f7fc1;--grid:rgba(74,155,224,.08);--wb:#3a1517;--wt:#ffb4b4;--cn:#fcd34d;--cnb:#2d2508}
+html[data-theme="dark"]{color-scheme:dark}
+:root[data-theme="dark"]{--bg:#0c1424;--card:#121c31;--soft:#0f1829;--ln:#233656;--tx:#eaf1fb;--mu:#9db0cc;--ac:#5aa5ea;--ac2:#3a86d8;--grid:rgba(90,165,234,.07);--sh:rgba(0,0,0,.55);--wb:#3a1517;--wt:#ffb4b4;--cn:#fcd34d;--cnb:#2d2508;--ov:rgba(0,0,0,.6)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;color:var(--tx);font:400 15px/1.5 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg) linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;transition:background-color .5s,color .5s}
+html{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;background-attachment:fixed;transition:background-color .6s ease}
+body{margin:0;min-height:100vh;color:var(--tx);font:400 15px/1.5 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent;transition:color .6s ease}
 .w{max-width:520px;margin:0 auto;padding:14px}
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.top{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--ln);border-radius:26px;padding:10px 12px;box-shadow:0 10px 30px -14px rgba(47,127,193,.5);animation:up .6s backwards}
+.top{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--ln);border-radius:26px;padding:10px 12px;box-shadow:0 10px 30px -16px var(--sh);animation:up .6s backwards}
 .lg{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px}
 .top b{flex:1;font-size:18px}
 .tg{width:42px;height:42px;border-radius:50%;border:1px solid var(--ln);background:var(--soft);color:var(--ac);font-size:18px;cursor:pointer;transition:transform .4s}.tg:hover{transform:rotate(180deg)}
-.card{position:relative;margin-top:16px;background:var(--card);border:1px solid var(--ln);border-radius:34px;padding:26px 18px 22px;box-shadow:0 20px 50px -24px rgba(47,127,193,.55);overflow:hidden;animation:up .7s .1s backwards}
+.card{position:relative;margin-top:16px;background:var(--card);border:1px solid var(--ln);border-radius:34px;padding:26px 18px 22px;box-shadow:0 20px 50px -26px var(--sh);overflow:hidden;animation:up .7s .1s backwards}
 .card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,transparent,var(--ac),transparent)}
 .ver{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 auto;max-width:100%;width:fit-content;background:var(--soft);border:1px solid var(--ln);border-radius:99px;padding:9px 14px;color:var(--ac);font-weight:800;font-size:12px;letter-spacing:.04em;text-align:center}
 .ver svg{flex:none;width:22px;height:22px}
 .av{width:116px;height:116px;border-radius:50%;margin:22px auto 14px;padding:5px;background:linear-gradient(135deg,var(--ac),#a9d0f0);box-shadow:0 14px 34px -10px var(--ac);animation:fl 5s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-5px)}}
-.av div{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 30% 20%,#2f63ad,#0a1836);display:grid;place-items:center;color:#fff;font-weight:800;font-size:46px}
+.av div{width:100%;height:100%;border-radius:50%;background:linear-gradient(145deg,var(--ac),var(--ac2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:46px}
 h1{margin:0;text-align:center;font-size:28px;font-weight:800;display:flex;justify-content:center;align-items:center;gap:8px}
 h1 svg{width:28px;height:28px}
 .hd{text-align:center;color:var(--ac);font-weight:700;letter-spacing:.08em;margin-top:2px}
@@ -35,10 +40,10 @@ h1 svg{width:28px;height:28px}
 .tabs{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:var(--soft);border:1px solid var(--ln);border-radius:24px;padding:5px;margin-bottom:22px}
 .tabs button{position:relative;z-index:1;border:0;background:none;color:var(--tx);font:700 14px inherit;font-family:inherit;padding:14px 4px;cursor:pointer;transition:color .3s}
 .tabs button.on{color:#fff}
-#pill{position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/3);border-radius:19px;background:linear-gradient(135deg,var(--ac),var(--ac2));box-shadow:0 10px 20px -8px var(--ac);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.pn{display:none}.pn.on{display:block;animation:up .5s cubic-bezier(.2,.7,.2,1)}
+#pill{position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/3);border-radius:19px;background:linear-gradient(135deg,var(--ac),var(--ac2));box-shadow:0 10px 20px -8px var(--ac);transition:transform .55s cubic-bezier(.34,1.25,.45,1)}
+
 .sh{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;padding-bottom:14px;border-bottom:1px solid var(--ln);margin-bottom:16px}
-.sh i{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#fff;font-style:normal;background:linear-gradient(135deg,#7c5cf0,#3b4fd8)}
+.sh i{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#fff;font-style:normal;background:linear-gradient(135deg,var(--ac),var(--ac2))}
 .it,.pc{display:flex;gap:14px;align-items:center;border:1px solid var(--ln);background:var(--soft);border-radius:26px;padding:16px;margin-bottom:14px;text-decoration:none;color:var(--tx);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
 a.it:hover,.pc:hover{transform:translateY(-3px);border-color:var(--ac);box-shadow:0 16px 30px -18px var(--ac)}
 .ico{position:relative;overflow:hidden;flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:22px}.ico img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -67,8 +72,7 @@ a.it:hover,.pc:hover{transform:translateY(-3px);border-color:var(--ac);box-shado
 .fab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px;text-decoration:none;animation:pulse 2.4s infinite}
 .fab::after{content:"";position:absolute;top:2px;right:2px;width:14px;height:14px;border-radius:50%;background:#ef4444;border:2px solid var(--card)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,127,193,.55)}70%{box-shadow:0 0 0 16px rgba(47,127,193,0)}100%{box-shadow:0 0 0 0 rgba(47,127,193,0)}}
-#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
-.mo{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}
+.mo{position:fixed;inset:0;background:var(--ov);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:40;opacity:0;pointer-events:none;transition:opacity .4s ease}
 .mo.on{opacity:1;pointer-events:auto}
 .dbox{width:min(92%,420px);text-align:left;max-height:86vh;overflow:auto;padding:18px}
 .dbox .ico img{margin:0;padding:0;max-width:none;border-radius:0;background:none}
@@ -91,83 +95,183 @@ a.it:hover,.pc:hover{transform:translateY(-3px);border-color:var(--ac);box-shado
 .btn.l{background:var(--soft);color:var(--tx);border:1px solid var(--ln);margin-top:10px}
 #toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:14px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;z-index:50;max-width:88%;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){.av,.fab{animation:none!important}html{scroll-behavior:auto}}
+
+html.tx,html.tx *,html.tx *::before,html.tx *::after{transition:background-color .6s ease,color .6s ease,border-color .6s ease,box-shadow .6s ease,fill .6s ease!important}
+.ver circle,h1 svg circle{fill:var(--ac)}.ver path{fill:#fff}
+.av div{position:relative;overflow:hidden}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#pw.ani{overflow:hidden;transition:height .5s cubic-bezier(.2,.7,.2,1)}
+.pn{display:none}.pn.on{display:block}
+.pn.on>*{animation:up .6s calc(var(--i,0)*70ms) cubic-bezier(.2,.7,.2,1) backwards}
+.pn.out{animation:out .2s ease forwards}@keyframes out{to{opacity:0;transform:translateY(-8px)}}
+.btn{transition:transform .25s,filter .25s}.btn:hover{filter:brightness(1.07);transform:translateY(-1px)}.btn:active{transform:scale(.97)}
+.tabs button:active,.x:active{transform:scale(.94)}
+.ico{transition:transform .35s}a.it:hover .ico{transform:scale(1.06) rotate(-3deg)}
+.fab{box-shadow:0 12px 26px -10px var(--sh)}
+#ed{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);border-top:1px solid var(--ln);box-shadow:0 -20px 50px -20px var(--sh);padding:12px;display:flex;flex-direction:column;gap:8px;max-height:56vh;transform:translateY(105%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#ed.on{transform:none}
+#ed textarea{flex:1;min-height:22vh;width:100%;font:12.5px/1.45 ui-monospace,Consolas,monospace;border:1px solid var(--ln);border-radius:12px;background:var(--soft);color:var(--tx);padding:10px;resize:vertical;tab-size:2;white-space:pre}
+#ed small{color:var(--mu);font-size:12px}#ed .r{display:flex;gap:8px;flex-wrap:wrap}
+#ed .btn{flex:1 1 auto;width:auto;margin:0;padding:10px 12px;font-size:13.5px}
+html.edm .w{padding-bottom:60vh}
 </style>
+<style id="cs"></style>
 </head>
 <body>
 <div class="w">
-<header class="top"><div class="lg">V</div><b>VPN Mạnh Tiến</b><button class="tg" id="tg" aria-label="Đổi giao diện">◐</button></header>
+<header class="top"><div class="lg" id="lg"></div><b id="bn"></b><button class="tg" id="tg" aria-label="Đổi giao diện">◐</button></header>
 <main class="card">
-<div class="ver"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2f7fc1"/><path d="M12 5l5 2v4c0 3.3-2.1 5.9-5 7-2.9-1.1-5-3.7-5-7V7z" fill="#0f1b33"/></svg>DỊCH VỤ VPN CHÍNH THỨC &amp; ĐÁNG TIN CẬY</div>
-<div class="av"><div>V</div></div>
-<h1>VPN Mạnh Tiến <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#3b82f6"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h1>
-<div class="hd">ID WECHAT:manhtien113</div>
-<div class="chips"><span>500GB</span><span>24/7</span><span>4K</span><span>美国</span></div>
-<p class="nt">Kết nối an toàn, truy cập mọi nơi. Nhận thanh toán qua Alipay, WeChat Pay, chuyển khoản, MoMo và ZaloPay.</p>
-<div class="tabs" id="tabs"><i id="pill"></i><button class="on" data-t="0">Bảng giá</button><button data-t="1">Liên hệ</button><button data-t="2">Ứng dụng</button></div>
-<section class="pn on" id="p0"></section><section class="pn" id="p1"></section><section class="pn" id="p2"></section>
-<div class="ft">By Mạnh Tiến 2026</div>
+<div class="ver"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#2f7fc1"/><path d="M12 5l5 2v4c0 3.3-2.1 5.9-5 7-2.9-1.1-5-3.7-5-7V7z" fill="#fff"/></svg><span id="vt"></span></div>
+<div class="av"><div id="av"></div></div>
+<h1><span id="h1"></span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#3b82f6"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h1>
+<div class="hd" id="hd"></div>
+<div class="chips" id="chips"></div>
+<p class="nt" id="nt"></p>
+<div class="tabs" id="tabs"></div>
+<div id="pw"><section class="pn on" id="p0"></section><section class="pn" id="p1"></section><section class="pn" id="p2"></section></div>
+<div class="ft" id="ft"></div>
 </main>
 </div>
-<canvas id="snow"></canvas>
-<a class="fab" href="https://zalo.me/0778285490" target="_blank" rel="noopener" aria-label="Chat Zalo">Zalo</a>
-<div class="mo" id="mo"><div class="box"><h3>WeChat</h3><p>Quét mã QR hoặc thêm bằng ID</p><img id="mq" alt="Mã QR"><div class="wid" id="mi"></div><button class="btn" id="mc">Sao chép ID</button><button class="btn l" id="cl">Đóng</button></div></div>
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Chat Zalo"></a>
+<div class="mo" id="mo"><div class="box"><h3 id="mt"></h3><p id="mh"></p><img id="mq" alt="Mã QR"><div class="wid" id="mi"></div><button class="btn" id="mc"></button><button class="btn l" id="cl"></button></div></div>
 <div class="mo" id="dm"><div class="box dbox"><div class="dh"><div class="ico" id="dic"></div><div><h3 id="dn"></h3><p id="dc"></p></div><button class="x" id="dx" aria-label="Đóng">✕</button></div><div id="dl"></div></div></div>
+<div id="ed"><b>Chế độ chỉnh sửa</b><small>Sửa JSON bên dưới → "Áp dụng" để xem ngay. Khi ưng ý: "Tải config.json" rồi up đè file config.json lên host (không cần up lại index.html).</small><textarea id="edt" spellcheck="false"></textarea><div class="r"><button class="btn" id="ea">Áp dụng</button><button class="btn l" id="ec">Sao chép JSON</button><button class="btn l" id="ed2">Tải config.json</button><button class="btn l" id="er">Khôi phục mặc định</button><button class="btn l" id="ex">Đóng</button></div></div>
 <div id="toast"></div>
 <script>
-/* ===== DỮ LIỆU: sửa tại đây ===== */
-const ZALO="0778285490",WECHAT="manhtien113",QR="logo+app/wechat-qr.png";
-const PLANS=[
-{name:"Nhu cầu cơ bản",sub:"Phù hợp dùng quốc tế · Ổn định – Tiết kiệm",srv:"Dùng server Mỹ / 美国",dev:3,feat:["500GB / tháng","Mở khoá ứng dụng","Truy cập toàn cầu"],rows:[["1 Tháng",18,"70.000đ"],["3 Tháng",50,"200.000đ"],["6 Tháng",100,"400.000đ"],["12 Tháng",200,"800.000đ"]]},
-{name:"Gói tốc độ cao",hot:1,sub:"Tối ưu tốc độ · Ổn định vượt trội",srv:"Xem video 4K · TikTok Shop",dev:2,feat:["500GB / tháng","Mở khoá ứng dụng","Ổn định giờ cao điểm","Tối ưu server Việt Nam","Hỗ trợ TikTok Shop"],rows:[["1 Tháng",32,"125.000đ"],["3 Tháng",96,"375.000đ"],["6 Tháng",192,"750.000đ"],["12 Tháng",384,"1.500.000đ"]]}];
-const APPS=[
-{n:"Tik Tok",s:"TikTok + plugin",i:"logo+app/IMG_3591.jpeg",l:"T",c:"#0068ff",d:"Mạng xã hội",v:[["Android","https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file","TikTok"],
-                                                                                                ["Android","https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file","2.24-plugin"]]},
-{n:"Clash Mi",i:"logo+app/IMG_3592.jpeg",l:"C",c:"#1e6fd9",d:"VPN & Proxy",v:[["Android","https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"],
-                                                                              ["Windows","https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"]]},
-{n:"YoutubePremiun",i:"logo+app/IMG_3597.png",l:"Y",c:"#e8590c",d:"Mạng xã hội",v:[["Android","https://www.mediafire.com/file/jk1uq3h35w6ftvr/youtube-morphe-v20.40.45-all.apk/file"]]},
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
-                                                                            ["Windows","#"]]},
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
-                                                                            ["Windows","#"]]},
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],["Windows","#"]]},
-                                                                            
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
-                                                                            ["Windows","#"]]}];
-/* ================================= */
-const $=s=>document.querySelector(s),sh=(g,t,c)=>`<div class="sh"><i${c?` style="background:${c}"`:""}>${g}</i>${t}</div>`;
-$("#p0").innerHTML=sh("¥","Bảng giá 2026")+PLANS.map(p=>`<div class="pc"><div class="ph"><div><h3>${p.name}${p.hot?'<span class="hot">NEW</span>':""}</h3><p>${p.sub}</p><span class="sv">${p.srv}</span></div><div class="dv"><b>${p.dev}</b>thiết bị</div></div><div class="ck">${p.feat.map(f=>`<span>✓ ${f}</span>`).join("")}<em>⚠ Lưu ý: Không hỗ trợ game</em></div><div class="th"><span>Thời hạn</span><span>Giá (CNY)</span><span>Giá (VND)</span><span></span></div>${p.rows.map(r=>`<a class="tr" href="https://zalo.me/${ZALO}" target="_blank" rel="noopener" data-buy="Mình muốn mua ${p.name} - ${r[0]}"><i>${r[0]}</i><u>${r[1]} 元</u><b>${r[2]}</b><s>Mua</s></a>`).join("")}</div>`).join("");
-$("#p2").innerHTML=sh("⤓","Tải ứng dụng","linear-gradient(135deg,#34c759,#1f9d45)")+APPS.map((a,i)=>`<div class="it ap"><div class="hr"><div class="ico" style="background:${a.c}">${a.l||""}${a.i?`<img src="${a.i}" alt="" onerror="this.remove()">`:""}</div><div><h3>${a.n}</h3><p>${a.d}</p></div></div><button class="btn" style="margin-top:12px" data-o="${i}">⤓ Tuỳ chọn tải xuống</button></div>`).join("");
-$("#p1").innerHTML=sh("☎","Thông tin liên hệ","linear-gradient(135deg,#2f7fc1,#1f5fa0)")+
-`<a class="it" href="https://zalo.me/${ZALO}" target="_blank" rel="noopener"><div class="ico" style="background:#0068ff">Z</div><div><h3>Zalo</h3><p>${ZALO}</p></div><span class="gt">›</span></a>
-<a class="it" href="#" data-w="1"><div class="ico" style="background:#07c160">W</div><div><h3>WeChat</h3><p>${WECHAT} · mã QR</p></div><span class="gt">›</span></a>
-<div class="it"><div class="ico" style="background:#e8590c">¥</div><div><h3>Thanh toán</h3><p>Alipay, WeChat Pay, chuyển khoản ngân hàng, MoMo, ZaloPay</p></div></div>
-<div class="it"><div class="ico" style="background:#7c5cf0">24</div><div><h3>Hỗ trợ 24/7</h3><p>Tư vấn và xử lý nhanh chóng mọi lúc</p></div></div>`;
-let tt;const toast=m=>{const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2800)};
+/* =====================================================================
+   CẤU HÌNH TRUNG TÂM – MỌI NỘI DUNG / MÀU SẮC / LINK NẰM Ở ĐÂY
+   Có 3 cách chỉnh, không cần sửa phần code bên dưới:
+   1) Sửa trực tiếp khối DEFAULT này trong index.html.
+   2) Tạo file config.json cùng thư mục với index.html (chỉ cần ghi phần muốn đổi,
+      ví dụ {"brand":{"footer":"By ABC 2027"}}). File này luôn được tải mới nhất.
+   3) Mở trang với đuôi ?edit (vd: tenmiencuaban.com/?edit) để sửa trực tiếp trên trang,
+      bấm "Tải config.json" rồi up đè lên host.
+   Mục có "hide":true sẽ bị ẩn. Văn bản cho phép dùng HTML (vd <b>đậm</b>).
+   ===================================================================== */
+const DEFAULT={
+ /* [MÀU / GIAO DIỆN] mode: "light" (trắng) hoặc "dark". toggle:false = ẩn nút đổi sáng/tối.
+    light / dark: ghi đè biến màu, vd {"--ac":"#e8590c"}. Các biến: --bg nền, --card thẻ, --soft ô nhạt,
+    --ln viền, --tx chữ, --mu chữ phụ, --ac & --ac2 màu chủ đạo (gradient), --sh bóng đổ, --ov lớp phủ popup */
+ theme:{mode:"light",toggle:true,light:{},dark:{}},
+ /* [ĐẦU TRANG] logo/avatar là chữ hoặc HTML; avatarImg = link ảnh đại diện (để "" nếu không dùng) */
+ brand:{name:"VPN Mạnh Tiến",logo:"V",avatar:"V",avatarImg:"",
+  badge:"DỊCH VỤ VPN CHÍNH THỨC & ĐÁNG TIN CẬY",id:"ID WECHAT:manhtien113",
+  chips:["500GB","24/7","4K","美国"],
+  note:"Kết nối an toàn, truy cập mọi nơi. Nhận thanh toán qua Alipay, WeChat Pay, chuyển khoản, MoMo và ZaloPay.",
+  footer:"By Mạnh Tiến 2026"},
+ /* [TÊN 3 TAB] đúng 3 mục theo thứ tự: Bảng giá – Liên hệ – Ứng dụng */
+ tabs:["Bảng giá","Liên hệ","Ứng dụng"],
+ /* [NÚT ZALO NỔI] */
+ fab:{show:true,label:"Zalo"},
+ /* [TAB LIÊN HỆ] zalo/wechat dùng thay cho {zalo} {wechat} {zaloLink} trong items.
+    href:"#wechat" = mở popup mã QR. Thêm/bớt/đổi thứ tự item tuỳ ý. */
+ contact:{title:"Thông tin liên hệ",icon:"☎",zalo:"0778285490",wechat:"manhtien113",qr:"logo+app/wechat-qr.png",
+  items:[
+  {icon:"Z",bg:"#0068ff",title:"Zalo",text:"{zalo}",href:"{zaloLink}"},
+  {icon:"W",bg:"#07c160",title:"WeChat",text:"{wechat} · mã QR",href:"#wechat"},
+  {icon:"¥",bg:"#e8590c",title:"Thanh toán",text:"Alipay, WeChat Pay, chuyển khoản ngân hàng, MoMo, ZaloPay"},
+  {icon:"24",bg:"#3a86d8",title:"Hỗ trợ 24/7",text:"Tư vấn và xử lý nhanh chóng mọi lúc"}]},
+ /* [TAB BẢNG GIÁ] mỗi gói: name, hot (nhãn như "NEW", để "" nếu không), sub, srv, dev (số thiết bị),
+    feat (danh sách tính năng), rows (thời hạn t / giá CNY / giá VND). warn riêng cho từng gói nếu muốn. */
+ pricing:{title:"Bảng giá 2026",icon:"¥",warn:"⚠ Lưu ý: Không hỗ trợ game",head:["Thời hạn","Giá (CNY)","Giá (VND)"],
+  unit:"thiết bị",buy:"Mua",buyMsg:"Mình muốn mua {plan} - {time}",
+  plans:[
+  {name:"Nhu cầu cơ bản",hot:"",sub:"Phù hợp dùng quốc tế · Ổn định – Tiết kiệm",srv:"Dùng server Mỹ / 美国",dev:3,
+   feat:["500GB / tháng","Mở khoá ứng dụng","Truy cập toàn cầu"],
+   rows:[{t:"1 Tháng",cny:"18 元",vnd:"70.000đ"},{t:"3 Tháng",cny:"50 元",vnd:"200.000đ"},{t:"6 Tháng",cny:"100 元",vnd:"400.000đ"},{t:"12 Tháng",cny:"200 元",vnd:"800.000đ"}]},
+  {name:"Gói tốc độ cao",hot:"NEW",sub:"Tối ưu tốc độ · Ổn định vượt trội",srv:"Xem video 4K · TikTok Shop",dev:2,
+   feat:["500GB / tháng","Mở khoá ứng dụng","Ổn định giờ cao điểm","Tối ưu server Việt Nam","Hỗ trợ TikTok Shop"],
+   rows:[{t:"1 Tháng",cny:"32 元",vnd:"125.000đ"},{t:"3 Tháng",cny:"96 元",vnd:"375.000đ"},{t:"6 Tháng",cny:"192 元",vnd:"750.000đ"},{t:"12 Tháng",cny:"384 元",vnd:"1.500.000đ"}]}]},
+ /* [TAB ỨNG DỤNG] mỗi app: n tên, d mô tả ngắn, s dòng phụ trong popup (bỏ trống = tự đếm số phiên bản),
+    i đường dẫn logo, l chữ dự phòng, c màu nền logo, v danh sách bản tải {os,url,label}. url "#" = nút tải bị mờ. */
+ apps:{title:"Tải ứng dụng",icon:"⤓",btn:"⤓ Tuỳ chọn tải xuống",
+  list:[
+  {n:"Tik Tok",s:"TikTok + plugin",i:"logo+app/IMG_3591.jpeg",l:"T",c:"#0068ff",d:"Mạng xã hội",v:[
+   {os:"Android",url:"https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file",label:"TikTok"},
+   {os:"Android",url:"https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file",label:"2.24-plugin"}]},
+  {n:"Clash Mi",i:"logo+app/IMG_3592.jpeg",l:"C",c:"#1e6fd9",d:"VPN & Proxy",v:[
+   {os:"Android",url:"https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"},
+   {os:"Windows",url:"https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"}]},
+  {n:"YoutubePremiun",i:"logo+app/IMG_3597.png",l:"Y",c:"#e8590c",d:"Mạng xã hội",v:[
+   {os:"Android",url:"https://www.mediafire.com/file/jk1uq3h35w6ftvr/youtube-morphe-v20.40.45-all.apk/file"}]},
+  {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]},
+  {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]},
+  {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]},
+  {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]}]},
+ /* [CÂU CHỮ THÔNG BÁO / POPUP] {n} = số phiên bản */
+ text:{copied:"Đã sao chép link tải",buyCopied:"Đã sao chép nội dung, dán vào Zalo để gửi",wcTitle:"WeChat",wcHint:"Quét mã QR hoặc thêm bằng ID",
+  copyId:"Sao chép ID",idCopied:"Đã sao chép ✓",idManual:"Giữ và chép ID phía trên",close:"Đóng",versions:"{n} phiên bản sẵn sàng tải về"}
+};
+/* ===================== PHẦN CODE – thường không cần sửa ===================== */
+const $=s=>document.querySelector(s),R=document.documentElement;
+const esc=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const clone=o=>JSON.parse(JSON.stringify(o));
+const merge=(a,b)=>{if(b&&typeof b=="object"&&!Array.isArray(b)&&a&&typeof a=="object"&&!Array.isArray(a)){for(const k in b)a[k]=merge(a[k],b[k]);return a}return b===undefined?a:b};
+const vars=o=>Object.entries(o||{}).map(([k,v])=>k+":"+v).join(";");
+const sh=(g,t,c)=>`<div class="sh"><i${c?` style="background:${esc(c)}"`:""}>${g}</i>${t}</div>`;
+let C=clone(DEFAULT),cur=0,shown=0,tm,tm2,touched=0,tt;
+const toast=m=>{const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2800)};
 const SV='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">',DL=SV+'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>',CP=SV+'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h8"/></svg>';
-function openDl(i){const a=APPS[i],ic=$("#dic");ic.style.background=a.c;ic.innerHTML=(a.l||"")+(a.i?`<img src="${a.i}" alt="" onerror="this.remove()">`:"");$("#dn").textContent=a.n;$("#dc").textContent=a.s!==undefined?a.s:a.v.length+" phiên bản sẵn sàng tải về";
- $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vi">${v[0][0]}</div><div class="vt"><h4>${k+1}. ${v[2]||v[0]}</h4><p>${v[0]}</p></div><button class="cp" data-cp="${v[1]}" aria-label="Sao chép link">${CP}</button><a class="dwn${v[1]==="#"?" off":""}" href="${v[1]}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
-function tab(i){document.querySelectorAll("#tabs button").forEach((b,k)=>b.classList.toggle("on",k===i));document.querySelectorAll(".pn").forEach((p,k)=>p.classList.toggle("on",k===i));$("#pill").style.transform=`translateX(${i*100}%)`}
-document.addEventListener("click",e=>{const t=e.target,tb=t.closest("[data-t]"),b=t.closest("[data-buy]"),w=t.closest("[data-w]");
+function setTheme(m,anim){if(anim){R.classList.add("tx");clearTimeout(setTheme.t);setTheme.t=setTimeout(()=>R.classList.remove("tx"),750)}
+ R.dataset.theme=m;$('meta[name=color-scheme]').content=m;requestAnimationFrame(()=>{$('meta[name=theme-color]').content=getComputedStyle(R).getPropertyValue("--bg").trim()||"#fff"})}
+function render(){
+ const B=C.brand,P=C.pricing,A=C.apps,K=C.contact,T=C.text,z="https://zalo.me/"+K.zalo;
+ const fill=s=>String(s==null?"":s).replace(/\{zaloLink\}/g,z).replace(/\{zalo\}/g,K.zalo).replace(/\{wechat\}/g,K.wechat);
+ document.title=B.name;
+ $("#cs").textContent=`:root{${vars(C.theme.light)}}:root[data-theme="dark"]{${vars(C.theme.dark)}}`;
+ if(!touched)setTheme(C.theme.mode=="dark"?"dark":"light");
+ $("#tg").style.display=C.theme.toggle===false?"none":"";
+ $("#lg").innerHTML=B.logo;$("#bn").innerHTML=B.name;$("#vt").innerHTML=B.badge;$("#h1").innerHTML=B.name;$("#hd").innerHTML=B.id;
+ $("#av").innerHTML=B.avatar+(B.avatarImg?`<img src="${esc(B.avatarImg)}" alt="" onerror="this.remove()">`:"");
+ $("#chips").innerHTML=B.chips.map(c=>`<span>${c}</span>`).join("");$("#chips").style.display=B.chips.length?"":"none";
+ $("#nt").innerHTML=B.note;$("#ft").innerHTML=B.footer;
+ const f=$("#fab");f.href=z;f.innerHTML=C.fab.label;f.style.display=C.fab.show===false?"none":"";
+ $("#mt").textContent=T.wcTitle;$("#mh").textContent=T.wcHint;$("#mc").textContent=T.copyId;$("#cl").textContent=T.close;
+ $("#tabs").innerHTML='<i id="pill"></i>'+C.tabs.map((t,k)=>`<button data-t="${k}"${k==cur?' class="on"':""}>${t}</button>`).join("");
+ $("#pill").style.transform=`translateX(${cur*100}%)`;
+ $("#p0").innerHTML=sh(P.icon,P.title)+P.plans.map(p=>{if(p.hide)return"";const w=p.warn!==undefined?p.warn:P.warn;
+  return `<div class="pc"><div class="ph"><div><h3>${p.name}${p.hot?`<span class="hot">${p.hot}</span>`:""}</h3><p>${p.sub}</p><span class="sv">${p.srv}</span></div><div class="dv"><b>${p.dev}</b>${P.unit}</div></div><div class="ck">${p.feat.map(x=>`<span>✓ ${x}</span>`).join("")}${w?`<em>${w}</em>`:""}</div><div class="th"><span>${P.head[0]}</span><span>${P.head[1]}</span><span>${P.head[2]}</span><span></span></div>${p.rows.map(r=>`<a class="tr" href="${esc(z)}" target="_blank" rel="noopener" data-buy="${esc(P.buyMsg.replace("{plan}",p.name).replace("{time}",r.t))}"><i>${r.t}</i><u>${r.cny}</u><b>${r.vnd}</b><s>${P.buy}</s></a>`).join("")}</div>`}).join("");
+ $("#p1").innerHTML=sh(K.icon,K.title,"linear-gradient(135deg,var(--ac),var(--ac2))")+K.items.map(o=>{if(o.hide)return"";const h=fill(o.href),w=h=="#wechat",tag=h?"a":"div",
+  at=h?` href="${esc(w?"#":h)}"${w?' data-w="1"':' target="_blank" rel="noopener"'}`:"";
+  return `<${tag} class="it"${at}><div class="ico" style="background:${esc(o.bg)}">${o.icon}</div><div><h3>${o.title}</h3><p>${fill(o.text)}</p></div>${h?'<span class="gt">›</span>':""}</${tag}>`}).join("");
+ $("#p2").innerHTML=sh(A.icon,A.title,"linear-gradient(135deg,#34c759,#1f9d45)")+A.list.map((a,i)=>a.hide?"":`<div class="it ap"><div class="hr"><div class="ico" style="background:${esc(a.c)}">${a.l||""}${a.i?`<img src="${esc(a.i)}" alt="" onerror="this.remove()">`:""}</div><div><h3>${a.n}</h3><p>${a.d}</p></div></div><button class="btn" style="margin-top:12px" data-o="${i}">${A.btn}</button></div>`).join("");
+ document.querySelectorAll(".pn").forEach((p,k)=>{p.classList.toggle("on",k===shown);p.classList.remove("out");[...p.children].forEach((c,j)=>c.style.setProperty("--i",j))});
+}
+function openDl(i){const a=C.apps.list[i],ic=$("#dic");ic.style.background=a.c;ic.innerHTML=(a.l||"")+(a.i?`<img src="${esc(a.i)}" alt="" onerror="this.remove()">`:"");$("#dn").textContent=a.n;
+ $("#dc").textContent=a.s?a.s:C.text.versions.replace("{n}",a.v.length);
+ $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vi">${v.os[0]}</div><div class="vt"><h4>${k+1}. ${v.label||v.os}</h4><p>${v.os}</p></div><button class="cp" data-cp="${esc(v.url)}" aria-label="Sao chép link">${CP}</button><a class="dwn${v.url==="#"?" off":""}" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
+function tab(i){if(i===cur)return;cur=i;
+ document.querySelectorAll("#tabs button").forEach((b,k)=>b.classList.toggle("on",k===i));$("#pill").style.transform=`translateX(${i*100}%)`;
+ const pw=$("#pw");clearTimeout(tm);clearTimeout(tm2);pw.style.height=pw.offsetHeight+"px";pw.classList.add("ani");$("#p"+shown).classList.add("out");
+ tm=setTimeout(()=>{document.querySelectorAll(".pn").forEach(p=>p.classList.remove("on","out"));const n=$("#p"+cur);n.classList.add("on");shown=cur;pw.style.height=n.offsetHeight+"px";
+  tm2=setTimeout(()=>{pw.style.height="";pw.classList.remove("ani")},540)},200)}
+document.addEventListener("click",e=>{const t=e.target,tb=t.closest("[data-t]"),b=t.closest("[data-buy]"),w=t.closest("[data-w]"),o=t.closest("[data-o]"),cp=t.closest("[data-cp]"),T=C.text;
  if(tb)tab(+tb.dataset.t);
- if(w){e.preventDefault();$("#mi").textContent=WECHAT;const q=$("#mq");q.style.display="block";q.onerror=()=>{q.style.display="none"};q.src=QR;$("#mo").classList.add("on")}
- const o=t.closest("[data-o]"),cp=t.closest("[data-cp]");
+ if(w){e.preventDefault();$("#mi").textContent=C.contact.wechat;const q=$("#mq");q.style.display="block";q.onerror=()=>{q.style.display="none"};q.src=C.contact.qr;$("#mo").classList.add("on")}
  if(o)openDl(+o.dataset.o);
- if(cp){try{navigator.clipboard.writeText(cp.dataset.cp).catch(()=>{})}catch(x){}toast("Đã sao chép link tải")}
+ if(cp){try{navigator.clipboard.writeText(cp.dataset.cp).catch(()=>{})}catch(x){}toast(T.copied)}
  if(t.id==="dm"||t.closest("#dx"))$("#dm").classList.remove("on");
  if(t.id==="mo"||t.id==="cl")$("#mo").classList.remove("on");
- if(b){try{navigator.clipboard.writeText(b.dataset.buy).catch(()=>{})}catch(x){}toast("Đã sao chép nội dung, dán vào Zalo để gửi")}});
-$("#mc").addEventListener("click",async()=>{const b=$("#mc");try{await navigator.clipboard.writeText(WECHAT);b.textContent="Đã sao chép ✓"}catch(e){b.textContent="Giữ và chép ID phía trên"}setTimeout(()=>{b.textContent="Sao chép ID"},1800)});
-const R=document.documentElement,isD=()=>R.dataset.theme==="dark";
-$("#tg").addEventListener("click",()=>{R.dataset.theme=isD()?"light":"dark"});
-(function(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
- const c=$("#snow"),x=c.getContext("2d");let W,H,F=[],col="120,160,230",t=0;
- const nf=r=>({x:Math.random()*W,y:r?Math.random()*H:-10,r:Math.random()*2.6+.8,v:Math.random()*.8+.4,p:Math.random()*6.28,s:Math.random()*.02+.005});
- function rs(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);const n=Math.min(90,Math.round(W/9));while(F.length<n)F.push(nf(true));F.length=n}
- function fr(){if(!(t++%30))col=isD()?"255,255,255":"110,150,225";x.clearRect(0,0,W,H);
-  for(const f of F){f.y+=f.v;f.p+=f.s;f.x+=Math.sin(f.p)*.6;if(f.y>H+10)Object.assign(f,nf(false));x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fillStyle=`rgba(${col},${.3+f.r/6})`;x.fill()}
-  requestAnimationFrame(fr)}
- addEventListener("resize",rs);rs();fr()})();
+ if(b){try{navigator.clipboard.writeText(b.dataset.buy).catch(()=>{})}catch(x){}toast(T.buyCopied)}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#mo").classList.remove("on");$("#dm").classList.remove("on")}});
+$("#mc").addEventListener("click",async()=>{const b=$("#mc"),T=C.text;try{await navigator.clipboard.writeText(C.contact.wechat);b.textContent=T.idCopied}catch(e){b.textContent=T.idManual}setTimeout(()=>{b.textContent=T.copyId},1800)});
+$("#tg").addEventListener("click",()=>{touched=1;setTheme(R.dataset.theme==="dark"?"light":"dark",1)});
+/* ---- Chế độ chỉnh sửa: mở trang với ?edit ---- */
+const EDIT=/[?&#]edit\b/.test(location.search+location.hash),KEY="vpn_cfg_draft",ed=$("#ed"),et=$("#edt");
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(C))}catch(e){}};
+const openEd=()=>{et.value=JSON.stringify(C,null,1);ed.classList.add("on");R.classList.add("edm")};
+$("#ea").onclick=()=>{try{C=merge(clone(DEFAULT),JSON.parse(et.value));render();save();toast("Đã áp dụng ✓ (chỉ hiển thị trên máy này)")}catch(e){toast("JSON chưa đúng: "+e.message)}};
+$("#ec").onclick=async()=>{try{await navigator.clipboard.writeText(et.value)}catch(e){et.select();document.execCommand("copy")}toast("Đã sao chép JSON")};
+$("#ed2").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([et.value],{type:"application/json"}));a.download="config.json";a.click()};
+$("#er").onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}C=clone(DEFAULT);render();et.value=JSON.stringify(C,null,1);toast("Đã khôi phục mặc định")};
+$("#ex").onclick=()=>{ed.classList.remove("on");R.classList.remove("edm")};
+/* ---- Khởi động: hiện ngay bản mặc định, rồi nạp config.json (nếu có) ---- */
+(async()=>{render();let j=null;
+ try{const r=await fetch("config.json?v="+Date.now(),{cache:"no-store"});if(r.ok)j=await r.json()}catch(e){}
+ if(j)C=merge(C,j);
+ if(EDIT)try{const d=localStorage.getItem(KEY);if(d)C=merge(C,JSON.parse(d))}catch(e){}
+ if(j||EDIT)render();
+ if(EDIT)openEd()})();
 </script>
 </body>
 </html>
