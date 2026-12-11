@@ -82,7 +82,7 @@ a.it:hover,.pc:hover{transform:translateY(-3px);border-color:var(--ac);box-shado
 .vr{display:flex;align-items:center;gap:10px;border:1px solid var(--ln);background:var(--soft);border-radius:20px;padding:10px;margin-bottom:10px;animation:up .4s backwards}
 .vr.f{border-color:var(--ac);background:linear-gradient(135deg,rgba(47,127,193,.14),var(--soft))}
 .vi{flex:none;width:44px;height:44px;border-radius:13px;background:var(--card);border:1px solid var(--ln);color:var(--ac);display:grid;place-items:center;font-weight:800}
-.vt{flex:1;min-width:0}.vt h4{margin:0;font-size:15.5px;overflow-wrap:anywhere}.vt p{margin:0;font-size:13px;color:var(--mu)}
+.vt{flex:1;min-width:0;padding-left:6px}.vt h4{margin:0;font-size:15.5px;overflow-wrap:anywhere}.vt p{margin:0;font-size:13px;color:var(--mu)}
 .cp,.dwn{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;cursor:pointer;border:1px solid var(--ln);background:var(--card);color:var(--tx);transition:transform .25s,filter .25s}
 .dwn{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border:0}
 .cp:hover,.dwn:hover{transform:translateY(-2px)}.cp:active,.dwn:active{transform:scale(.93)}
@@ -187,13 +187,13 @@ const DEFAULT={
  apps:{title:"Tải ứng dụng",icon:"⤓",btn:"⤓ Tuỳ chọn tải xuống",
   list:[
   {n:"Tik Tok",s:"TikTok + plugin",i:"logo+app/IMG_3591.jpeg",l:"T",c:"#0068ff",d:"Mạng xã hội",v:[
-   {os:"1 Android",url:"https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file",label:"TikTok"},
-   {os:"2 Android",url:"https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file",label:"2.24-plugin"}]},
+   {os:"Android",url:"https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file",label:"TikTok"},
+   {os:"Android",url:"https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file",label:"2.24-plugin"}]},
   {n:"Clash Mi",i:"logo+app/IMG_3592.jpeg",l:"C",c:"#1e6fd9",d:"VPN & Proxy",v:[
-   {os:"1 Android",url:"https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"},
-   {os:"1 Windows",url:"https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"}]},
-  {n:"YoutubePremiun",s:"Youtube + microg",i:"logo+app/IMG_3597.png",l:"Y",c:"#e8590c",d:"Mạng xã hội",v:[
-   {os:"1 Android",url:"https://www.mediafire.com/file/jk1uq3h35w6ftvr/youtube-morphe-v20.40.45-all.apk/file"}]},
+   {os:"Android",url:"https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"},
+   {os:"Windows",url:"https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"}]},
+  {n:"YoutubePremiun",i:"logo+app/IMG_3597.png",l:"Y",c:"#e8590c",d:"Mạng xã hội",v:[
+   {os:"Android",url:"https://www.mediafire.com/file/jk1uq3h35w6ftvr/youtube-morphe-v20.40.45-all.apk/file"}]},
   {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]},
   {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]},
   {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[{os:"Android",url:"#"},{os:"Windows",url:"#"}]},
@@ -239,7 +239,7 @@ function render(){
 }
 function openDl(i){const a=C.apps.list[i],ic=$("#dic");ic.style.background=a.c;ic.innerHTML=(a.l||"")+(a.i?`<img src="${esc(a.i)}" alt="" onerror="this.remove()">`:"");$("#dn").textContent=a.n;
  $("#dc").textContent=a.s?a.s:C.text.versions.replace("{n}",a.v.length);
- $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vi">${v.os[0]}</div><div class="vt"><h4>${k+1}. ${v.label||v.os}</h4><p>${v.os}</p></div><button class="cp" data-cp="${esc(v.url)}" aria-label="Sao chép link">${CP}</button><a class="dwn${v.url==="#"?" off":""}" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
+ $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vt"><h4>${k+1}. ${v.label||v.os}</h4><p>${v.os}</p></div><button class="cp" data-cp="${esc(v.url)}" aria-label="Sao chép link">${CP}</button><a class="dwn${v.url==="#"?" off":""}" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
 function tab(i){if(i===cur)return;cur=i;
  document.querySelectorAll("#tabs button").forEach((b,k)=>b.classList.toggle("on",k===i));$("#pill").style.transform=`translateX(${i*100}%)`;
  const pw=$("#pw");clearTimeout(tm);clearTimeout(tm2);pw.style.height=pw.offsetHeight+"px";pw.classList.add("ani");$("#p"+shown).classList.add("out");
