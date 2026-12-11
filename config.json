@@ -1,0 +1,289 @@
+{
+ "theme": {
+  "mode": "light",
+  "toggle": true,
+  "light": {},
+  "dark": {}
+ },
+ "brand": {
+  "name": "VPN Mạnh Tiến",
+  "logo": "V",
+  "avatar": "V",
+  "avatarImg": "",
+  "badge": "DỊCH VỤ VPN CHÍNH THỨC & ĐÁNG TIN CẬY",
+  "id": "ID WECHAT:manhtien113",
+  "chips": [
+   "500GB",
+   "24/7",
+   "4K",
+   "美国"
+  ],
+  "note": "Kết nối an toàn, truy cập mọi nơi. Nhận thanh toán qua Alipay, WeChat Pay, chuyển khoản, MoMo và ZaloPay.",
+  "footer": "By Mạnh Tiến 2026"
+ },
+ "tabs": [
+  "Bảng giá",
+  "Liên hệ",
+  "Ứng dụng"
+ ],
+ "fab": {
+  "show": true,
+  "label": "Zalo"
+ },
+ "contact": {
+  "title": "Thông tin liên hệ",
+  "icon": "☎",
+  "zalo": "0778285490",
+  "wechat": "manhtien113",
+  "qr": "logo+app/wechat-qr.png",
+  "items": [
+   {
+    "icon": "Z",
+    "bg": "#0068ff",
+    "title": "Zalo",
+    "text": "{zalo}",
+    "href": "{zaloLink}"
+   },
+   {
+    "icon": "W",
+    "bg": "#07c160",
+    "title": "WeChat",
+    "text": "{wechat} · mã QR",
+    "href": "#wechat"
+   },
+   {
+    "icon": "¥",
+    "bg": "#e8590c",
+    "title": "Thanh toán",
+    "text": "Alipay, WeChat Pay, chuyển khoản ngân hàng, MoMo, ZaloPay"
+   },
+   {
+    "icon": "24",
+    "bg": "#3a86d8",
+    "title": "Hỗ trợ 24/7",
+    "text": "Tư vấn và xử lý nhanh chóng mọi lúc"
+   }
+  ]
+ },
+ "pricing": {
+  "title": "Bảng giá 2026",
+  "icon": "¥",
+  "warn": "⚠ Lưu ý: Không hỗ trợ game",
+  "head": [
+   "Thời hạn",
+   "Giá (CNY)",
+   "Giá (VND)"
+  ],
+  "unit": "thiết bị",
+  "buy": "Mua",
+  "buyMsg": "Mình muốn mua {plan} - {time}",
+  "plans": [
+   {
+    "name": "Nhu cầu cơ bản",
+    "hot": "",
+    "sub": "Phù hợp dùng quốc tế · Ổn định – Tiết kiệm",
+    "srv": "Dùng server Mỹ / 美国",
+    "dev": 3,
+    "feat": [
+     "500GB / tháng",
+     "Mở khoá ứng dụng",
+     "Truy cập toàn cầu"
+    ],
+    "rows": [
+     {
+      "t": "1 Tháng",
+      "cny": "18 元",
+      "vnd": "70.000đ"
+     },
+     {
+      "t": "3 Tháng",
+      "cny": "50 元",
+      "vnd": "200.000đ"
+     },
+     {
+      "t": "6 Tháng",
+      "cny": "100 元",
+      "vnd": "400.000đ"
+     },
+     {
+      "t": "12 Tháng",
+      "cny": "200 元",
+      "vnd": "800.000đ"
+     }
+    ]
+   },
+   {
+    "name": "Gói tốc độ cao",
+    "hot": "NEW",
+    "sub": "Tối ưu tốc độ · Ổn định vượt trội",
+    "srv": "Xem video 4K · TikTok Shop",
+    "dev": 2,
+    "feat": [
+     "500GB / tháng",
+     "Mở khoá ứng dụng",
+     "Ổn định giờ cao điểm",
+     "Tối ưu server Việt Nam",
+     "Hỗ trợ TikTok Shop"
+    ],
+    "rows": [
+     {
+      "t": "1 Tháng",
+      "cny": "32 元",
+      "vnd": "125.000đ"
+     },
+     {
+      "t": "3 Tháng",
+      "cny": "96 元",
+      "vnd": "375.000đ"
+     },
+     {
+      "t": "6 Tháng",
+      "cny": "192 元",
+      "vnd": "750.000đ"
+     },
+     {
+      "t": "12 Tháng",
+      "cny": "384 元",
+      "vnd": "1.500.000đ"
+     }
+    ]
+   }
+  ]
+ },
+ "apps": {
+  "title": "Tải ứng dụng",
+  "icon": "⤓",
+  "btn": "⤓ Tuỳ chọn tải xuống",
+  "list": [
+   {
+    "n": "Tik Tok",
+    "s": "TikTok + plugin",
+    "i": "logo+app/IMG_3591.jpeg",
+    "l": "T",
+    "c": "#0068ff",
+    "d": "Mạng xã hội",
+    "v": [
+     {
+      "os": "1.Android",
+      "url": "https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file",
+      "label": "TikTok"
+     },
+     {
+      "os": "2.Android",
+      "url": "https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file",
+      "label": "2.24-plugin"
+     }
+    ]
+   },
+   {
+    "n": "Clash Mi",
+    "i": "logo+app/IMG_3592.jpeg",
+    "l": "C",
+    "c": "#1e6fd9",
+    "d": "VPN & Proxy",
+    "v": [
+     {
+      "os": "Android",
+      "url": "https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"
+     },
+     {
+      "os": "Windows",
+      "url": "https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"
+     }
+    ]
+   },
+   {
+    "n": "YoutubePremiun",
+    "i": "logo+app/IMG_3597.png",
+    "l": "Y",
+    "c": "#e8590c",
+    "d": "Mạng xã hội",
+    "v": [
+     {
+      "os": "Android",
+      "url": "https://www.mediafire.com/file/jk1uq3h35w6ftvr/youtube-morphe-v20.40.45-all.apk/file"
+     }
+    ]
+   },
+   {
+    "n": "BiuBiu",
+    "i": "logo+app/IMG_3591.jpeg",
+    "l": "B",
+    "c": "#e8590c",
+    "d": "VPN & Proxy",
+    "v": [
+     {
+      "os": "Android",
+      "url": "#"
+     },
+     {
+      "os": "Windows",
+      "url": "#"
+     }
+    ]
+   },
+   {
+    "n": "BiuBiu",
+    "i": "logo+app/IMG_3591.jpeg",
+    "l": "B",
+    "c": "#e8590c",
+    "d": "VPN & Proxy",
+    "v": [
+     {
+      "os": "Android",
+      "url": "#"
+     },
+     {
+      "os": "Windows",
+      "url": "#"
+     }
+    ]
+   },
+   {
+    "n": "BiuBiu",
+    "i": "logo+app/IMG_3591.jpeg",
+    "l": "B",
+    "c": "#e8590c",
+    "d": "VPN & Proxy",
+    "v": [
+     {
+      "os": "Android",
+      "url": "#"
+     },
+     {
+      "os": "Windows",
+      "url": "#"
+     }
+    ]
+   },
+   {
+    "n": "BiuBiu",
+    "i": "logo+app/IMG_3591.jpeg",
+    "l": "B",
+    "c": "#e8590c",
+    "d": "VPN & Proxy",
+    "v": [
+     {
+      "os": "Android",
+      "url": "#"
+     },
+     {
+      "os": "Windows",
+      "url": "#"
+     }
+    ]
+   }
+  ]
+ },
+ "text": {
+  "copied": "Đã sao chép link tải",
+  "buyCopied": "Đã sao chép nội dung, dán vào Zalo để gửi",
+  "wcTitle": "WeChat",
+  "wcHint": "Quét mã QR hoặc thêm bằng ID",
+  "copyId": "Sao chép ID",
+  "idCopied": "Đã sao chép ✓",
+  "idManual": "Giữ và chép ID phía trên",
+  "close": "Đóng",
+  "versions": "{n} phiên bản sẵn sàng tải về"
+ }
+}
