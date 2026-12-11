@@ -164,12 +164,12 @@
     "d": "Mạng xã hội",
     "v": [
      {
-      "os": "1.Android",
+      "os": "Android",
       "url": "https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file",
       "label": "TikTok"
      },
      {
-      "os": "2.Android",
+      "os": "Android",
       "url": "https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file",
       "label": "2.24-plugin"
      }
@@ -205,7 +205,7 @@
       "label": "Youtube"
      },
       {
-      "os": "2.Android",
+      "os": "Android",
       "url": "https://www.mediafire.com/file/95lsn0z94bnnfx7/microg-7.6.0.apk/file",
       "label": "microg"
       }
