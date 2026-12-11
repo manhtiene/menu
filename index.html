@@ -121,17 +121,12 @@ const PLANS=[
 {name:"Nhu cầu cơ bản",sub:"Phù hợp dùng quốc tế · Ổn định – Tiết kiệm",srv:"Dùng server Mỹ / 美国",dev:3,feat:["500GB / tháng","Mở khoá ứng dụng","Truy cập toàn cầu"],rows:[["1 Tháng",18,"70.000đ"],["3 Tháng",50,"200.000đ"],["6 Tháng",100,"400.000đ"],["12 Tháng",200,"800.000đ"]]},
 {name:"Gói tốc độ cao",hot:1,sub:"Tối ưu tốc độ · Ổn định vượt trội",srv:"Xem video 4K · TikTok Shop",dev:2,feat:["500GB / tháng","Mở khoá ứng dụng","Ổn định giờ cao điểm","Tối ưu server Việt Nam","Hỗ trợ TikTok Shop"],rows:[["1 Tháng",32,"125.000đ"],["3 Tháng",96,"375.000đ"],["6 Tháng",192,"750.000đ"],["12 Tháng",384,"1.500.000đ"]]}];
 const APPS=[
-{n:"Tik Tok",s:"TikTok+plugin",i:"logo+app/IMG_3591.jpeg",l:"T",c:"#0068ff",d:"Mạng xã hội",v:[["Android","https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file","Tik Tok"],
-                                                                             ["Android","https://www.mediafire.com/file/ee7wjrfwjx437ad/2.42_plugin.apk/file","2.42-plugin"]]},
-{n:"Clash Mi",i:"logo+app/IMG_3592.jpeg",l:"C",c:"#1e6fd9",d:"VPN & Proxy",v:[["Android","https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"],
-                                                                              ["Windows","https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"]]},
+{n:"Tik Tok",i:"logo+app/IMG_3591.jpeg",l:"T",c:"#0068ff",d:"Mạng xã hội",v:[["Android","https://www.mediafire.com/file/hlairii48kfnnsn/TikTok1.0.6.47.9.3.apk/file"]]},
+{n:"Clash Mi",i:"logo+app/IMG_3592.jpeg",l:"C",c:"#1e6fd9",d:"VPN & Proxy",v:[["Android","https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_android_arm64-v8a.apk"],["Windows","https://cdn.gh-proxy.org/https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_windows_x64.exe"]]},
 {n:"YoutubePremiun",i:"logo+app/IMG_3597.png",l:"Y",c:"#e8590c",d:"Mạng xã hội",v:[["Android","https://www.mediafire.com/file/jk1uq3h35w6ftvr/youtube-morphe-v20.40.45-all.apk/file"]]},
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
-                                                                            ["Windows","#"]]},
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
-                                                                            ["Windows","#"]]},
-{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
-                                                                            ["Windows","#"]]},
+{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],["Windows","#"]]},
+{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],["Windows","#"]]},
+{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],["Windows","#"]]},
                                                                             
 {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],["Windows","#"]]}];
 /* ================================= */
@@ -145,7 +140,7 @@ $("#p1").innerHTML=sh("☎","Thông tin liên hệ","linear-gradient(135deg,#2f7
 <div class="it"><div class="ico" style="background:#7c5cf0">24</div><div><h3>Hỗ trợ 24/7</h3><p>Tư vấn và xử lý nhanh chóng mọi lúc</p></div></div>`;
 let tt;const toast=m=>{const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2800)};
 const SV='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">',DL=SV+'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>',CP=SV+'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h8"/></svg>';
-function openDl(i){const a=APPS[i],ic=$("#dic");ic.style.background=a.c;ic.innerHTML=(a.l||"")+(a.i?`<img src="${a.i}" alt="" onerror="this.remove()">`:"");$("#dn").textContent=a.n;$("#dc").textContent=a.v.length+" phiên bản sẵn sàng tải về";
+function openDl(i){const a=APPS[i],ic=$("#dic");ic.style.background=a.c;ic.innerHTML=(a.l||"")+(a.i?`<img src="${a.i}" alt="" onerror="this.remove()">`:"");$("#dn").textContent=a.n;$("#dc").textContent=a.s!==undefined?a.s:a.v.length+" phiên bản sẵn sàng tải về";
  $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vi">${v[0][0]}</div><div class="vt"><h4>${k+1}. ${v[2]||v[0]}</h4><p>Nền tảng: ${v[0]}</p></div><button class="cp" data-cp="${v[1]}" aria-label="Sao chép link">${CP}</button><a class="dwn${v[1]==="#"?" off":""}" href="${v[1]}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
 function tab(i){document.querySelectorAll("#tabs button").forEach((b,k)=>b.classList.toggle("on",k===i));document.querySelectorAll(".pn").forEach((p,k)=>p.classList.toggle("on",k===i));$("#pill").style.transform=`translateX(${i*100}%)`}
 document.addEventListener("click",e=>{const t=e.target,tb=t.closest("[data-t]"),b=t.closest("[data-buy]"),w=t.closest("[data-w]");
