@@ -135,6 +135,8 @@ const APPS=[
                                                                             
 {n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],
                                                                             ["Windows","#"]]}];
+                                                                            
+{n:"BiuBiu",i:"logo+app/IMG_3591.jpeg",l:"B",c:"#e8590c",d:"VPN & Proxy",v:[["Android","#"],["Windows","#"]]}];
 /* ================================= */
 const $=s=>document.querySelector(s),sh=(g,t,c)=>`<div class="sh"><i${c?` style="background:${c}"`:""}>${g}</i>${t}</div>`;
 $("#p0").innerHTML=sh("¥","Bảng giá 2026")+PLANS.map(p=>`<div class="pc"><div class="ph"><div><h3>${p.name}${p.hot?'<span class="hot">NEW</span>':""}</h3><p>${p.sub}</p><span class="sv">${p.srv}</span></div><div class="dv"><b>${p.dev}</b>thiết bị</div></div><div class="ck">${p.feat.map(f=>`<span>✓ ${f}</span>`).join("")}<em>⚠ Lưu ý: Không hỗ trợ game</em></div><div class="th"><span>Thời hạn</span><span>Giá (CNY)</span><span>Giá (VND)</span><span></span></div>${p.rows.map(r=>`<a class="tr" href="https://zalo.me/${ZALO}" target="_blank" rel="noopener" data-buy="Mình muốn mua ${p.name} - ${r[0]}"><i>${r[0]}</i><u>${r[1]} 元</u><b>${r[2]}</b><s>Mua</s></a>`).join("")}</div>`).join("");
@@ -147,7 +149,7 @@ $("#p1").innerHTML=sh("☎","Thông tin liên hệ","linear-gradient(135deg,#2f7
 let tt;const toast=m=>{const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2800)};
 const SV='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">',DL=SV+'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>',CP=SV+'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h8"/></svg>';
 function openDl(i){const a=APPS[i],ic=$("#dic");ic.style.background=a.c;ic.innerHTML=(a.l||"")+(a.i?`<img src="${a.i}" alt="" onerror="this.remove()">`:"");$("#dn").textContent=a.n;$("#dc").textContent=a.s!==undefined?a.s:a.v.length+" phiên bản sẵn sàng tải về";
- $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vi">${v[0][0]}</div><div class="vt"><h4>${k+1}. ${v[2]||v[0]}</h4><p>Nền tảng: ${v[0]}</p></div><button class="cp" data-cp="${v[1]}" aria-label="Sao chép link">${CP}</button><a class="dwn${v[1]==="#"?" off":""}" href="${v[1]}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
+ $("#dl").innerHTML=a.v.map((v,k)=>`<div class="vr${k?"":" f"}" style="animation-delay:${k*60}ms"><div class="vi">${v[0][0]}</div><div class="vt"><h4>${k+1}. ${v[2]||v[0]}</h4><p>${v[0]}</p></div><button class="cp" data-cp="${v[1]}" aria-label="Sao chép link">${CP}</button><a class="dwn${v[1]==="#"?" off":""}" href="${v[1]}" target="_blank" rel="noopener" aria-label="Tải xuống">${DL}</a></div>`).join("");$("#dm").classList.add("on")}
 function tab(i){document.querySelectorAll("#tabs button").forEach((b,k)=>b.classList.toggle("on",k===i));document.querySelectorAll(".pn").forEach((p,k)=>p.classList.toggle("on",k===i));$("#pill").style.transform=`translateX(${i*100}%)`}
 document.addEventListener("click",e=>{const t=e.target,tb=t.closest("[data-t]"),b=t.closest("[data-buy]"),w=t.closest("[data-w]");
  if(tb)tab(+tb.dataset.t);
